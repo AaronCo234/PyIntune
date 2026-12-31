@@ -1,0 +1,5 @@
+2026-12-01 08:00:01 INFO  Service started
+2026-12-01 08:00:04 INFO  Policy check finished in 3 seconds
+2026-12-01 08:05:10 WARN  App download is slow: Northwind VPN
+2026-12-01 08:06:42 ERROR App install failed: Northwind VPN, code 0x80070643
+2026-12-01 08:10:00 INFO  Next check in 60 minutes

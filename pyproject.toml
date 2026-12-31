@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intune-readonly-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for Intune and Entra ID reporting"
+readme = "README.md"
+authors = [{ name = "Aaron" }]
+requires-python = ">=3.12"
+dependencies = ["mcp>=2.4,<3", "msal>=1.40,<2", "openpyxl>=3.1.5,<4", "regex>=2026.1", "requests>=2.32,<3", "urllib3>=2.6.3,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=9"]
+
+[project.scripts]
+intune-readonly-mcp = "intune_readonly_mcp.server:main"
+
+[tool.setuptools]
+packages = ["intune_readonly_mcp"]
+
+[tool.setuptools.package-data]
+intune_readonly_mcp = ["sample_files/*", "sample_files/Logs/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=tests/run -p no:cacheprovider"
